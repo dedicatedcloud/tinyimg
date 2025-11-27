@@ -3,7 +3,7 @@ module github.com/dedicatedcloud/tinyimg
 go 1.22.0
 
 require (
-	github.com/chai2010/webp v1.1.1
+	github.com/chai2010/webp v1.4.0
 	github.com/foobaz/lossypng v0.0.0-20200814224715-48fa8819852a
 )
 
